@@ -1,0 +1,6 @@
+FB|FB01|Classic Rose Bouquet|25.0|Red Rose|Blush Pink|12
+FB|FB02|Sunny Sunflower Bouquet|20.0|Sunflower|Kraft Paper|6
+PF|PF01|Eternal Rose Dome|80.0|Standard|false
+PF|PF02|Royal Crystal Rose|95.0|Crystal|true
+BK|BK01|Spring Blossom Basket|70.0|Small|false
+BK|BK02|Grand Festive Hamper|90.0|Large|true
